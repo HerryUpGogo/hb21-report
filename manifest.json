@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "hb21-zh",
+    "title": "hb21 报告（中文）",
+    "lang": "zh-CN",
+    "src": "hb21_report_zh.mhtml",
+    "html_bytes": 177857,
+    "assets": 280,
+    "img_tags": 280,
+    "asset_bytes": 83384565,
+    "cid_left": 0,
+    "http_refs": 0
+  },
+  {
+    "slug": "hb21-en",
+    "title": "hb21 Report (English)",
+    "lang": "en",
+    "src": "hb21_report_en.mhtml",
+    "html_bytes": 184688,
+    "assets": 280,
+    "img_tags": 280,
+    "asset_bytes": 83384565,
+    "cid_left": 0,
+    "http_refs": 0
+  }
+]
